@@ -155,6 +155,12 @@ const CLUB = {
      ضع الصور في مجلد ./resources/img ثم عدّل المسارات هنا؛
      قبل ذلك تظهر بطاقاتٌ زخرفية أنيقة تلقائيًا (placeholder). */
   gallery: [
+	{
+      title: "تقديم نادي كولدن مين",
+      category: "عروض",
+      icon: "trees",
+      img: "./resources/img/تقديم النادي.png",
+    },
     {
       title: "كتيب أبجدية الصلاة : رحلة الشباب إلى عمق الصلاة",
       category: "محاضرات",

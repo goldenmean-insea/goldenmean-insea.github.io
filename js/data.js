@@ -173,6 +173,12 @@ const CLUB = {
       icon: "mountain",
       img: "./resources/img/حفظ القران الكريم.png",
     },
+	{
+      title: "محاضرة: إن هذا القرآن أنزل على سبعة أحرف",
+      category: "أمسية قرآنية",
+      icon: "sparkles",
+      img: "./resources/img/محاضرة أمسية قرآنية.png",
+    },
     {
       title: "أمسية قرآنية ختامية",
       category: "أمسية قرآنية",
